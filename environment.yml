@@ -1,0 +1,9 @@
+name: voiceme
+channels: [conda-forge, nodefaults]
+dependencies:
+  - python=3.11.18
+  - ffmpeg=9.1.0
+  - libsndfile=1.2.2
+  - pip=25.2
+  - pip:
+      - -r requirements.lock

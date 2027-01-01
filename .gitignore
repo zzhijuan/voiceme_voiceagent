@@ -1,0 +1,14 @@
+.local/
+.env*
+__pycache__/
+*.pyc
+.DS_Store
+models/*
+!models/model_manifest.json
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.onnx
+*.wav
+*.mp3

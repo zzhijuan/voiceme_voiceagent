@@ -1,0 +1,186 @@
+{
+  "files": [
+    {
+      "path": "openvoice_v2/converter/config.json",
+      "local_sha256": "9dfff60350b8c63f2c664efd92a61b2516efb22671466960f0e5dfebd881fa47",
+      "verified_against": "git_blob_sha1",
+      "bytes": 838,
+      "integrity": "passed"
+    },
+    {
+      "path": "openvoice_v2/converter/checkpoint.pth",
+      "local_sha256": "9652c27e92b6b2a91632590ac9962ef7ae2b712e5c5b7f4c34ec55ee2b37ab9e",
+      "verified_against": "sha256",
+      "bytes": 131320490,
+      "integrity": "passed"
+    },
+    {
+      "path": "openvoice_v2/base_speakers/ses/en-us.pth",
+      "local_sha256": "0d092d4af0815a4bfbc6105b65621ab68dc4c61b2f55044d8a66968a34947c32",
+      "verified_against": "sha256",
+      "bytes": 1701,
+      "integrity": "passed"
+    },
+    {
+      "path": "openvoice_v2/base_speakers/ses/en-au.pth",
+      "local_sha256": "5e9782233deef51fc5289d05ad4dd4ce12b196e282eccf6b6db6256bbd02daaa",
+      "verified_against": "sha256",
+      "bytes": 1701,
+      "integrity": "passed"
+    },
+    {
+      "path": "openvoice_v2/base_speakers/ses/en-br.pth",
+      "local_sha256": "2bf5a88025cfd10473b25d65d5c0e608338ce4533059c5f9a3383e69c812d389",
+      "verified_against": "sha256",
+      "bytes": 1701,
+      "integrity": "passed"
+    },
+    {
+      "path": "openvoice_v2/base_speakers/ses/en-india.pth",
+      "local_sha256": "ad03d946757e95fe9e13239aa4b11071d98f22316f604f34b1a0b4bdf41cda48",
+      "verified_against": "sha256",
+      "bytes": 1701,
+      "integrity": "passed"
+    },
+    {
+      "path": "openvoice_v2/base_speakers/ses/en-default.pth",
+      "local_sha256": "e4139de3bc2ea162f45a5a5f9559b710686c9689749b5ab8945ee5e2a082d154",
+      "verified_against": "sha256",
+      "bytes": 1783,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/config.json",
+      "local_sha256": "039116c927c70eaa4458d315ea83aaaa99e1fca1c621b50c8ca56b4a5700eb77",
+      "verified_against": "git_blob_sha1",
+      "bytes": 3488,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/checkpoint.pth",
+      "local_sha256": "acd278040eaf9536908e2b965273df5a731c44d8f0da66cc5fed7972772ed23c",
+      "verified_against": "sha256",
+      "bytes": 207860748,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/bert/config.json",
+      "local_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+      "verified_against": "git_blob_sha1",
+      "bytes": 570,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/bert/tokenizer_config.json",
+      "local_sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+      "verified_against": "git_blob_sha1",
+      "bytes": 48,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/bert/tokenizer.json",
+      "local_sha256": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+      "verified_against": "git_blob_sha1",
+      "bytes": 466062,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/bert/vocab.txt",
+      "local_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "verified_against": "git_blob_sha1",
+      "bytes": 231508,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/bert/model.safetensors",
+      "local_sha256": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3",
+      "verified_against": "sha256",
+      "bytes": 440449768,
+      "integrity": "passed"
+    },
+    {
+      "path": "openvoice_v2/wavmark.model.pkl",
+      "local_sha256": "7a3d873d115c2c644685fb4cf109bdb299718296b88c871d3cf1c8e4cbc13144",
+      "verified_against": "sha256",
+      "bytes": 10019039,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/nltk_data/taggers/averaged_perceptron_tagger.zip",
+      "local_sha256": "e1f13cf2532daadfd6f3bc481a49859f0b8ea6432ccdcd83e6a49a5f19008de9",
+      "verified_against": "sha256",
+      "bytes": 2526731,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/nltk_data/taggers/averaged_perceptron_tagger_eng.zip",
+      "local_sha256": "6025f530624335c67d6547d44757b357b4e79bae030a0383e9887a92c1718f0b",
+      "verified_against": "sha256",
+      "bytes": 1539115,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/nltk_data/corpora/cmudict.zip",
+      "local_sha256": "d07cca47fd72ad32ea9d8ad1219f85301eeaf4568f8b6b73747506a71fb5afd6",
+      "verified_against": "sha256",
+      "bytes": 896069,
+      "integrity": "passed"
+    },
+    {
+      "path": "openvoice_v2/silero_vad.onnx",
+      "local_sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31",
+      "verified_against": "git_blob_sha1",
+      "bytes": 2204103,
+      "integrity": "passed"
+    },
+    {
+      "path": "melo_tts/cmudict.rep",
+      "local_sha256": "d127b5ce8b8e695732701e8efde04b9b0fa11991218b1fb9d21bd0c9264636aa",
+      "verified_against": "git_blob_sha1",
+      "bytes": 3969309,
+      "integrity": "passed"
+    }
+  ],
+  "cpu": {
+    "openvoice_v2/converter/checkpoint.pth": "strict CPU state_dict match",
+    "openvoice_v2/wavmark.model.pkl": "strict CPU state_dict match",
+    "melo_tts/checkpoint.pth": "strict CPU state_dict match",
+    "openvoice_v2/base_speakers/ses/en-us.pth": [
+      1,
+      256,
+      1
+    ],
+    "openvoice_v2/base_speakers/ses/en-br.pth": [
+      1,
+      256,
+      1
+    ],
+    "openvoice_v2/base_speakers/ses/en-india.pth": [
+      1,
+      256,
+      1
+    ],
+    "openvoice_v2/base_speakers/ses/en-au.pth": [
+      1,
+      256,
+      1
+    ],
+    "openvoice_v2/base_speakers/ses/en-default.pth": [
+      1,
+      256,
+      1
+    ],
+    "openvoice_v2/silero_vad.onnx": "CPU session loaded",
+    "English preprocessing": "offline G2P, CMU dictionary and JSON tagger loaded",
+    "melo_tts/bert/model.safetensors": {
+      "status": "CPU loaded",
+      "unused": [
+        "bert.pooler.dense.bias",
+        "bert.pooler.dense.weight",
+        "cls.seq_relationship.bias",
+        "cls.seq_relationship.weight"
+      ]
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "path": "openvoice_v2/converter/config.json",
+    "source_url": "https://huggingface.co/myshell-ai/OpenVoiceV2/resolve/f36e7edfe1684461a8343844af60babc2efbb727/converter/config.json",
+    "revision": "f36e7edfe1684461a8343844af60babc2efbb727",
+    "size_bytes": 838,
+    "license": "MIT",
+    "upstream": {
+      "git_blob_sha1": "3e33566b0d976167bd5f15801ef7005d59143e2f"
+    },
+    "local_sha256": "9dfff60350b8c63f2c664efd92a61b2516efb22671466960f0e5dfebd881fa47",
+    "downloaded_utc": "2027-01-01T01:27:26.252468+00:00"
+  },
+  {
+    "path": "openvoice_v2/converter/checkpoint.pth",
+    "source_url": "https://huggingface.co/myshell-ai/OpenVoiceV2/resolve/f36e7edfe1684461a8343844af60babc2efbb727/converter/checkpoint.pth",
+    "revision": "f36e7edfe1684461a8343844af60babc2efbb727",
+    "size_bytes": 131320490,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "9652c27e92b6b2a91632590ac9962ef7ae2b712e5c5b7f4c34ec55ee2b37ab9e"
+    },
+    "local_sha256": "9652c27e92b6b2a91632590ac9962ef7ae2b712e5c5b7f4c34ec55ee2b37ab9e",
+    "downloaded_utc": "2027-01-01T01:27:29.271751+00:00"
+  },
+  {
+    "path": "openvoice_v2/base_speakers/ses/en-us.pth",
+    "source_url": "https://huggingface.co/myshell-ai/OpenVoiceV2/resolve/f36e7edfe1684461a8343844af60babc2efbb727/base_speakers/ses/en-us.pth",
+    "revision": "f36e7edfe1684461a8343844af60babc2efbb727",
+    "size_bytes": 1701,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "0d092d4af0815a4bfbc6105b65621ab68dc4c61b2f55044d8a66968a34947c32"
+    },
+    "local_sha256": "0d092d4af0815a4bfbc6105b65621ab68dc4c61b2f55044d8a66968a34947c32",
+    "downloaded_utc": "2027-01-01T01:27:29.545625+00:00"
+  },
+  {
+    "path": "openvoice_v2/base_speakers/ses/en-au.pth",
+    "source_url": "https://huggingface.co/myshell-ai/OpenVoiceV2/resolve/f36e7edfe1684461a8343844af60babc2efbb727/base_speakers/ses/en-au.pth",
+    "revision": "f36e7edfe1684461a8343844af60babc2efbb727",
+    "size_bytes": 1701,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "5e9782233deef51fc5289d05ad4dd4ce12b196e282eccf6b6db6256bbd02daaa"
+    },
+    "local_sha256": "5e9782233deef51fc5289d05ad4dd4ce12b196e282eccf6b6db6256bbd02daaa",
+    "downloaded_utc": "2027-01-01T01:27:29.808762+00:00"
+  },
+  {
+    "path": "openvoice_v2/base_speakers/ses/en-br.pth",
+    "source_url": "https://huggingface.co/myshell-ai/OpenVoiceV2/resolve/f36e7edfe1684461a8343844af60babc2efbb727/base_speakers/ses/en-br.pth",
+    "revision": "f36e7edfe1684461a8343844af60babc2efbb727",
+    "size_bytes": 1701,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "2bf5a88025cfd10473b25d65d5c0e608338ce4533059c5f9a3383e69c812d389"
+    },
+    "local_sha256": "2bf5a88025cfd10473b25d65d5c0e608338ce4533059c5f9a3383e69c812d389",
+    "downloaded_utc": "2027-01-01T01:27:30.056479+00:00"
+  },
+  {
+    "path": "openvoice_v2/base_speakers/ses/en-india.pth",
+    "source_url": "https://huggingface.co/myshell-ai/OpenVoiceV2/resolve/f36e7edfe1684461a8343844af60babc2efbb727/base_speakers/ses/en-india.pth",
+    "revision": "f36e7edfe1684461a8343844af60babc2efbb727",
+    "size_bytes": 1701,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "ad03d946757e95fe9e13239aa4b11071d98f22316f604f34b1a0b4bdf41cda48"
+    },
+    "local_sha256": "ad03d946757e95fe9e13239aa4b11071d98f22316f604f34b1a0b4bdf41cda48",
+    "downloaded_utc": "2027-01-01T01:27:30.338487+00:00"
+  },
+  {
+    "path": "openvoice_v2/base_speakers/ses/en-default.pth",
+    "source_url": "https://huggingface.co/myshell-ai/OpenVoiceV2/resolve/f36e7edfe1684461a8343844af60babc2efbb727/base_speakers/ses/en-default.pth",
+    "revision": "f36e7edfe1684461a8343844af60babc2efbb727",
+    "size_bytes": 1783,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "e4139de3bc2ea162f45a5a5f9559b710686c9689749b5ab8945ee5e2a082d154"
+    },
+    "local_sha256": "e4139de3bc2ea162f45a5a5f9559b710686c9689749b5ab8945ee5e2a082d154",
+    "downloaded_utc": "2027-01-01T01:27:30.595985+00:00"
+  },
+  {
+    "path": "melo_tts/config.json",
+    "source_url": "https://huggingface.co/myshell-ai/MeloTTS-English/resolve/bb4fb7346d566d277ba8c8c7dbfdf6786139b8ef/config.json",
+    "revision": "bb4fb7346d566d277ba8c8c7dbfdf6786139b8ef",
+    "size_bytes": 3488,
+    "license": "MIT",
+    "upstream": {
+      "git_blob_sha1": "c86f50565b62f3caa07fa9ad795db1169be2253a"
+    },
+    "local_sha256": "039116c927c70eaa4458d315ea83aaaa99e1fca1c621b50c8ca56b4a5700eb77",
+    "downloaded_utc": "2027-01-01T01:27:30.740895+00:00"
+  },
+  {
+    "path": "melo_tts/checkpoint.pth",
+    "source_url": "https://huggingface.co/myshell-ai/MeloTTS-English/resolve/bb4fb7346d566d277ba8c8c7dbfdf6786139b8ef/checkpoint.pth",
+    "revision": "bb4fb7346d566d277ba8c8c7dbfdf6786139b8ef",
+    "size_bytes": 207860748,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "acd278040eaf9536908e2b965273df5a731c44d8f0da66cc5fed7972772ed23c"
+    },
+    "local_sha256": "acd278040eaf9536908e2b965273df5a731c44d8f0da66cc5fed7972772ed23c",
+    "downloaded_utc": "2027-01-01T01:27:35.079687+00:00"
+  },
+  {
+    "path": "melo_tts/bert/config.json",
+    "source_url": "https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/config.json",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "size_bytes": 570,
+    "license": "Apache-2.0",
+    "upstream": {
+      "git_blob_sha1": "45a2321a7ecfdaaf60a6c1fd7f5463994cc8907d"
+    },
+    "local_sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "downloaded_utc": "2027-01-01T01:27:35.196398+00:00"
+  },
+  {
+    "path": "melo_tts/bert/tokenizer_config.json",
+    "source_url": "https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer_config.json",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "size_bytes": 48,
+    "license": "Apache-2.0",
+    "upstream": {
+      "git_blob_sha1": "e5c73d8a50df1f56fb5b0b8002d7cf4010afdccb"
+    },
+    "local_sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+    "downloaded_utc": "2027-01-01T01:27:35.309269+00:00"
+  },
+  {
+    "path": "melo_tts/bert/tokenizer.json",
+    "source_url": "https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer.json",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "size_bytes": 466062,
+    "license": "Apache-2.0",
+    "upstream": {
+      "git_blob_sha1": "949a6f013d67eb8a5b4b5b46026217b888021b88"
+    },
+    "local_sha256": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "downloaded_utc": "2027-01-01T01:27:35.512582+00:00"
+  },
+  {
+    "path": "melo_tts/bert/vocab.txt",
+    "source_url": "https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/vocab.txt",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "size_bytes": 231508,
+    "license": "Apache-2.0",
+    "upstream": {
+      "git_blob_sha1": "fb140275c155a9c7c5a3b3e0e77a9e839594a938"
+    },
+    "local_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "downloaded_utc": "2027-01-01T01:27:35.687855+00:00"
+  },
+  {
+    "path": "melo_tts/bert/model.safetensors",
+    "source_url": "https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/model.safetensors",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "size_bytes": 440449768,
+    "license": "Apache-2.0",
+    "upstream": {
+      "sha256": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3"
+    },
+    "local_sha256": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3",
+    "downloaded_utc": "2027-01-01T01:27:43.360148+00:00"
+  },
+  {
+    "path": "openvoice_v2/wavmark.model.pkl",
+    "source_url": "https://huggingface.co/M4869/WavMark/resolve/0ad3c7b74f641bddb61f6b85cdf2de0d93a5bfef/step59000_snr39.99_pesq4.35_BERP_none0.30_mean1.81_std1.81.model.pkl",
+    "revision": "0ad3c7b74f641bddb61f6b85cdf2de0d93a5bfef",
+    "size_bytes": 10019039,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "7a3d873d115c2c644685fb4cf109bdb299718296b88c871d3cf1c8e4cbc13144"
+    },
+    "local_sha256": "7a3d873d115c2c644685fb4cf109bdb299718296b88c871d3cf1c8e4cbc13144",
+    "downloaded_utc": "2027-01-01T01:27:44.102120+00:00"
+  },
+  {
+    "path": "melo_tts/nltk_data/taggers/averaged_perceptron_tagger.zip",
+    "source_url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/taggers/averaged_perceptron_tagger.zip",
+    "revision": "550b6625bcef1f2abff2ff770a5a0d272c9c6b2a",
+    "size_bytes": 2526731,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "e1f13cf2532daadfd6f3bc481a49859f0b8ea6432ccdcd83e6a49a5f19008de9"
+    },
+    "local_sha256": "e1f13cf2532daadfd6f3bc481a49859f0b8ea6432ccdcd83e6a49a5f19008de9",
+    "downloaded_utc": "2027-01-01T01:27:44.642135+00:00"
+  },
+  {
+    "path": "melo_tts/nltk_data/taggers/averaged_perceptron_tagger_eng.zip",
+    "source_url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/taggers/averaged_perceptron_tagger_eng.zip",
+    "revision": "550b6625bcef1f2abff2ff770a5a0d272c9c6b2a",
+    "size_bytes": 1539115,
+    "license": "MIT",
+    "upstream": {
+      "sha256": "6025f530624335c67d6547d44757b357b4e79bae030a0383e9887a92c1718f0b"
+    },
+    "local_sha256": "6025f530624335c67d6547d44757b357b4e79bae030a0383e9887a92c1718f0b",
+    "downloaded_utc": "2027-01-01T01:27:44.934754+00:00"
+  },
+  {
+    "path": "melo_tts/nltk_data/corpora/cmudict.zip",
+    "source_url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/corpora/cmudict.zip",
+    "revision": "550b6625bcef1f2abff2ff770a5a0d272c9c6b2a",
+    "size_bytes": 896069,
+    "license": "CMUdict 0.6",
+    "upstream": {
+      "sha256": "d07cca47fd72ad32ea9d8ad1219f85301eeaf4568f8b6b73747506a71fb5afd6"
+    },
+    "local_sha256": "d07cca47fd72ad32ea9d8ad1219f85301eeaf4568f8b6b73747506a71fb5afd6",
+    "downloaded_utc": "2027-01-01T01:27:45.132027+00:00"
+  },
+  {
+    "path": "openvoice_v2/silero_vad.onnx",
+    "source_url": "https://raw.githubusercontent.com/snakers4/silero-vad/446da2ad95fc90d67a3b12e12ea3f5410b9b3ec4/src/silero_vad/data/silero_vad.onnx",
+    "revision": "446da2ad95fc90d67a3b12e12ea3f5410b9b3ec4",
+    "size_bytes": 2204103,
+    "license": "MIT",
+    "upstream": {
+      "git_blob_sha1": "f3aa68d990e039c19832edc9c04f79e473bf71b3"
+    },
+    "local_sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31",
+    "downloaded_utc": "2027-01-01T01:27:45.470594+00:00"
+  },
+  {
+    "path": "melo_tts/cmudict.rep",
+    "source_url": "https://raw.githubusercontent.com/myshell-ai/MeloTTS/209145371cff8fc3bd60d7be902ea69cbdb7965a/melo/text/cmudict.rep",
+    "revision": "209145371cff8fc3bd60d7be902ea69cbdb7965a",
+    "size_bytes": 3969309,
+    "license": "CMUdict 0.6",
+    "upstream": {
+      "git_blob_sha1": "9bc61ebd759c72458da28bb74e039298068fcc0b"
+    },
+    "local_sha256": "d127b5ce8b8e695732701e8efde04b9b0fa11991218b1fb9d21bd0c9264636aa",
+    "downloaded_utc": "2027-01-01T01:27:45.824385+00:00"
+  }
+]
